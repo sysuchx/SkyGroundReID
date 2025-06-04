@@ -83,7 +83,7 @@ We modify Line 215 in `make_model_clipreid.py` from: `ctx_init = "A photo of a X
 
   
   
-If you have any questions, please feel free to contact me at **chenhx@mail2.sysu.edu.cn**.
+If you have any questions, please feel free to contact me at **chenhx87@mail2.sysu.edu.cn**.
 
 
 # Acknowledgment
